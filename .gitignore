@@ -1,0 +1,26 @@
+.env
+.env.*
+!.env.example
+
+# Corpus PDF binaries are large (about 150 MB); the manifest and fetch script
+# are committed so the corpus is fully reproducible.
+data/corpus/
+data/*.sqlite3
+data/fetch.log
+
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+.pytest_cache/
+.coverage
+htmlcov/
+
+.idea/
+.vscode/
+.DS_Store

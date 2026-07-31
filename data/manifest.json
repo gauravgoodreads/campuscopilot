@@ -1,0 +1,1271 @@
+[
+  {
+    "doc_id": "GiLT_Augmenting_Transformer_Language_Models_with_Dependency_Graphs",
+    "filename": "GiLT_Augmenting_Transformer_Language_Models_with_Dependency_Graphs.pdf",
+    "title": "GiLT: Augmenting Transformer Language Models with Dependency Graphs",
+    "arxiv_id": "2605.15562v1",
+    "source_url": "https://arxiv.org/pdf/2605.15562v1",
+    "abs_url": "https://arxiv.org/abs/2605.15562v1",
+    "authors": [
+      "Tianyu Huang",
+      "Yida Zhao",
+      "Chuyan Zhou",
+      "Kewei Tu"
+    ],
+    "published": "2026-05-15T03:08:49Z",
+    "course": "CS6741-Neural-Language-Models",
+    "semester": "Fall2024",
+    "bytes": 544541
+  },
+  {
+    "doc_id": "Segatron_Segment_Aware_Transformer_for_Language_Modeling_and_Understan",
+    "filename": "Segatron_Segment_Aware_Transformer_for_Language_Modeling_and_Understan.pdf",
+    "title": "Segatron: Segment-Aware Transformer for Language Modeling and Understanding",
+    "arxiv_id": "2004.14996v2",
+    "source_url": "https://arxiv.org/pdf/2004.14996v2",
+    "abs_url": "https://arxiv.org/abs/2004.14996v2",
+    "authors": [
+      "He Bai",
+      "Peng Shi",
+      "Jimmy Lin",
+      "Yuqing Xie",
+      "Luchen Tan",
+      "Kun Xiong",
+      "Wen Gao",
+      "Ming Li"
+    ],
+    "published": "2020-04-30T17:38:27Z",
+    "course": "CS6741-Neural-Language-Models",
+    "semester": "Fall2024",
+    "bytes": 1696188
+  },
+  {
+    "doc_id": "Dependency_Transformer_Grammars_Integrating_Dependency_Structures_into",
+    "filename": "Dependency_Transformer_Grammars_Integrating_Dependency_Structures_into.pdf",
+    "title": "Dependency Transformer Grammars: Integrating Dependency Structures into Transformer Language Models",
+    "arxiv_id": "2407.17406v1",
+    "source_url": "https://arxiv.org/pdf/2407.17406v1",
+    "abs_url": "https://arxiv.org/abs/2407.17406v1",
+    "authors": [
+      "Yida Zhao",
+      "Chao Lou",
+      "Kewei Tu"
+    ],
+    "published": "2024-07-24T16:38:38Z",
+    "course": "CS6741-Neural-Language-Models",
+    "semester": "Fall2024",
+    "bytes": 572989
+  },
+  {
+    "doc_id": "Latent_Positional_Information_is_in_the_Self_Attention_Variance_of_Tra",
+    "filename": "Latent_Positional_Information_is_in_the_Self_Attention_Variance_of_Tra.pdf",
+    "title": "Latent Positional Information is in the Self-Attention Variance of Transformer Language Models Without Positional Embeddings",
+    "arxiv_id": "2305.13571v1",
+    "source_url": "https://arxiv.org/pdf/2305.13571v1",
+    "abs_url": "https://arxiv.org/abs/2305.13571v1",
+    "authors": [
+      "Ta-Chung Chi",
+      "Ting-Han Fan",
+      "Li-Wei Chen",
+      "Alexander I. Rudnicky",
+      "Peter J. Ramadge"
+    ],
+    "published": "2023-05-23T01:03:40Z",
+    "course": "CS6741-Neural-Language-Models",
+    "semester": "Fall2024",
+    "bytes": 592593
+  },
+  {
+    "doc_id": "Chess_as_a_Testbed_for_Language_Model_State_Tracking",
+    "filename": "Chess_as_a_Testbed_for_Language_Model_State_Tracking.pdf",
+    "title": "Chess as a Testbed for Language Model State Tracking",
+    "arxiv_id": "2102.13249v2",
+    "source_url": "https://arxiv.org/pdf/2102.13249v2",
+    "abs_url": "https://arxiv.org/abs/2102.13249v2",
+    "authors": [
+      "Shubham Toshniwal",
+      "Sam Wiseman",
+      "Karen Livescu",
+      "Kevin Gimpel"
+    ],
+    "published": "2021-02-26T01:16:23Z",
+    "course": "CS6741-Neural-Language-Models",
+    "semester": "Fall2024",
+    "bytes": 1191338
+  },
+  {
+    "doc_id": "Language_Modeling_with_Deep_Transformers",
+    "filename": "Language_Modeling_with_Deep_Transformers.pdf",
+    "title": "Language Modeling with Deep Transformers",
+    "arxiv_id": "1905.04226v2",
+    "source_url": "https://arxiv.org/pdf/1905.04226v2",
+    "abs_url": "https://arxiv.org/abs/1905.04226v2",
+    "authors": [
+      "Kazuki Irie",
+      "Albert Zeyer",
+      "Ralf Schl\u00fcter",
+      "Hermann Ney"
+    ],
+    "published": "2019-05-10T15:50:00Z",
+    "course": "CS6741-Neural-Language-Models",
+    "semester": "Fall2024",
+    "bytes": 532319
+  },
+  {
+    "doc_id": "N_Grammer_Augmenting_Transformers_with_latent_n_grams",
+    "filename": "N_Grammer_Augmenting_Transformers_with_latent_n_grams.pdf",
+    "title": "N-Grammer: Augmenting Transformers with latent n-grams",
+    "arxiv_id": "2207.06366v1",
+    "source_url": "https://arxiv.org/pdf/2207.06366v1",
+    "abs_url": "https://arxiv.org/abs/2207.06366v1",
+    "authors": [
+      "Aurko Roy",
+      "Rohan Anil",
+      "Guangda Lai",
+      "Benjamin Lee",
+      "Jeffrey Zhao",
+      "Shuyuan Zhang",
+      "Shibo Wang",
+      "Ye Zhang"
+    ],
+    "published": "2022-07-13T17:18:02Z",
+    "course": "CS6741-Neural-Language-Models",
+    "semester": "Fall2024",
+    "bytes": 404890
+  },
+  {
+    "doc_id": "Exploring_Software_Naturalness_through_Neural_Language_Models",
+    "filename": "Exploring_Software_Naturalness_through_Neural_Language_Models.pdf",
+    "title": "Exploring Software Naturalness through Neural Language Models",
+    "arxiv_id": "2006.12641v2",
+    "source_url": "https://arxiv.org/pdf/2006.12641v2",
+    "abs_url": "https://arxiv.org/abs/2006.12641v2",
+    "authors": [
+      "Luca Buratti",
+      "Saurabh Pujar",
+      "Mihaela Bornea",
+      "Scott McCarley",
+      "Yunhui Zheng",
+      "Gaetano Rossiello",
+      "Alessandro Morari",
+      "Jim Laredo"
+    ],
+    "published": "2020-06-22T21:56:14Z",
+    "course": "CS6741-Neural-Language-Models",
+    "semester": "Fall2024",
+    "bytes": 192405
+  },
+  {
+    "doc_id": "A_Meta_Learning_Perspective_on_Transformers_for_Causal_Language_Modeli",
+    "filename": "A_Meta_Learning_Perspective_on_Transformers_for_Causal_Language_Modeli.pdf",
+    "title": "A Meta-Learning Perspective on Transformers for Causal Language Modeling",
+    "arxiv_id": "2310.05884v2",
+    "source_url": "https://arxiv.org/pdf/2310.05884v2",
+    "abs_url": "https://arxiv.org/abs/2310.05884v2",
+    "authors": [
+      "Xinbo Wu",
+      "Lav R. Varshney"
+    ],
+    "published": "2023-10-09T17:27:36Z",
+    "course": "CS6741-Neural-Language-Models",
+    "semester": "Fall2024",
+    "bytes": 6012489
+  },
+  {
+    "doc_id": "Detecting_out_of_distribution_text_using_topological_features_of_trans",
+    "filename": "Detecting_out_of_distribution_text_using_topological_features_of_trans.pdf",
+    "title": "Detecting out-of-distribution text using topological features of transformer-based language models",
+    "arxiv_id": "2311.13102v2",
+    "source_url": "https://arxiv.org/pdf/2311.13102v2",
+    "abs_url": "https://arxiv.org/abs/2311.13102v2",
+    "authors": [
+      "Andres Pollano",
+      "Anupam Chaudhuri",
+      "Anj Simmons"
+    ],
+    "published": "2023-11-22T02:04:35Z",
+    "course": "CS6741-Neural-Language-Models",
+    "semester": "Fall2024",
+    "bytes": 4605632
+  },
+  {
+    "doc_id": "A_Transformer_with_Stack_Attention",
+    "filename": "A_Transformer_with_Stack_Attention.pdf",
+    "title": "A Transformer with Stack Attention",
+    "arxiv_id": "2405.04515v2",
+    "source_url": "https://arxiv.org/pdf/2405.04515v2",
+    "abs_url": "https://arxiv.org/abs/2405.04515v2",
+    "authors": [
+      "Jiaoda Li",
+      "Jennifer C. White",
+      "Mrinmaya Sachan",
+      "Ryan Cotterell"
+    ],
+    "published": "2024-05-07T17:47:57Z",
+    "course": "CS6741-Neural-Language-Models",
+    "semester": "Fall2024",
+    "bytes": 774412
+  },
+  {
+    "doc_id": "Probability_Distributions_Computed_by_Autoregressive_Transformers",
+    "filename": "Probability_Distributions_Computed_by_Autoregressive_Transformers.pdf",
+    "title": "Probability Distributions Computed by Autoregressive Transformers",
+    "arxiv_id": "2510.27118v4",
+    "source_url": "https://arxiv.org/pdf/2510.27118v4",
+    "abs_url": "https://arxiv.org/abs/2510.27118v4",
+    "authors": [
+      "Andy Yang",
+      "Anej Svete",
+      "Jiaoda Li",
+      "Anthony Widjaja Lin",
+      "Jonathan Rawski",
+      "Ryan Cotterell",
+      "David Chiang"
+    ],
+    "published": "2025-10-31T02:41:05Z",
+    "course": "CS6741-Neural-Language-Models",
+    "semester": "Fall2024",
+    "bytes": 540412
+  },
+  {
+    "doc_id": "Language_Models_with_Transformers",
+    "filename": "Language_Models_with_Transformers.pdf",
+    "title": "Language Models with Transformers",
+    "arxiv_id": "1904.09408v2",
+    "source_url": "https://arxiv.org/pdf/1904.09408v2",
+    "abs_url": "https://arxiv.org/abs/1904.09408v2",
+    "authors": [
+      "Chenguang Wang",
+      "Mu Li",
+      "Alexander J. Smola"
+    ],
+    "published": "2019-04-20T06:43:14Z",
+    "course": "CS6741-Neural-Language-Models",
+    "semester": "Fall2024",
+    "bytes": 351467
+  },
+  {
+    "doc_id": "DiTAR_Diffusion_Transformer_Autoregressive_Modeling_for_Speech_Generat",
+    "filename": "DiTAR_Diffusion_Transformer_Autoregressive_Modeling_for_Speech_Generat.pdf",
+    "title": "DiTAR: Diffusion Transformer Autoregressive Modeling for Speech Generation",
+    "arxiv_id": "2502.03930v4",
+    "source_url": "https://arxiv.org/pdf/2502.03930v4",
+    "abs_url": "https://arxiv.org/abs/2502.03930v4",
+    "authors": [
+      "Dongya Jia",
+      "Zhuo Chen",
+      "Jiawei Chen",
+      "Chenpeng Du",
+      "Jian Wu",
+      "Jian Cong",
+      "Xiaobin Zhuang",
+      "Chumin Li"
+    ],
+    "published": "2025-02-06T10:09:49Z",
+    "course": "CS6741-Neural-Language-Models",
+    "semester": "Fall2024",
+    "bytes": 1789815
+  },
+  {
+    "doc_id": "Qwen_Goes_Brrr_Off_the_Shelf_RAG_for_Ukrainian_Multi_Domain_Document_U",
+    "filename": "Qwen_Goes_Brrr_Off_the_Shelf_RAG_for_Ukrainian_Multi_Domain_Document_U.pdf",
+    "title": "Qwen Goes Brrr: Off-the-Shelf RAG for Ukrainian Multi-Domain Document Understanding",
+    "arxiv_id": "2605.10296v1",
+    "source_url": "https://arxiv.org/pdf/2605.10296v1",
+    "abs_url": "https://arxiv.org/abs/2605.10296v1",
+    "authors": [
+      "Anton Bazdyrev",
+      "Ivan Bashtovyi",
+      "Ivan Havlytskyi",
+      "Oleksandr Kharytonov",
+      "Artur Khodakovskyi"
+    ],
+    "published": "2026-05-11T09:55:28Z",
+    "course": "CS6890-Information-Retrieval",
+    "semester": "Fall2024",
+    "bytes": 298229
+  },
+  {
+    "doc_id": "Analysing_the_Robustness_of_Dual_Encoders_for_Dense_Retrieval_Against_",
+    "filename": "Analysing_the_Robustness_of_Dual_Encoders_for_Dense_Retrieval_Against_.pdf",
+    "title": "Analysing the Robustness of Dual Encoders for Dense Retrieval Against Misspellings",
+    "arxiv_id": "2205.02303v1",
+    "source_url": "https://arxiv.org/pdf/2205.02303v1",
+    "abs_url": "https://arxiv.org/abs/2205.02303v1",
+    "authors": [
+      "Georgios Sidiropoulos",
+      "Evangelos Kanoulas"
+    ],
+    "published": "2022-05-04T19:48:13Z",
+    "course": "CS6890-Information-Retrieval",
+    "semester": "Fall2024",
+    "bytes": 630020
+  },
+  {
+    "doc_id": "CG_RAG_Research_Question_Answering_by_Citation_Graph_Retrieval_Augment",
+    "filename": "CG_RAG_Research_Question_Answering_by_Citation_Graph_Retrieval_Augment.pdf",
+    "title": "CG-RAG: Research Question Answering by Citation Graph Retrieval-Augmented LLMs",
+    "arxiv_id": "2501.15067v1",
+    "source_url": "https://arxiv.org/pdf/2501.15067v1",
+    "abs_url": "https://arxiv.org/abs/2501.15067v1",
+    "authors": [
+      "Yuntong Hu",
+      "Zhihan Lei",
+      "Zhongjie Dai",
+      "Allen Zhang",
+      "Abhinav Angirekula",
+      "Zheng Zhang",
+      "Liang Zhao"
+    ],
+    "published": "2025-01-25T04:18:08Z",
+    "course": "CS6890-Information-Retrieval",
+    "semester": "Fall2024",
+    "bytes": 958034
+  },
+  {
+    "doc_id": "Query_Embedding_Pruning_for_Dense_Retrieval",
+    "filename": "Query_Embedding_Pruning_for_Dense_Retrieval.pdf",
+    "title": "Query Embedding Pruning for Dense Retrieval",
+    "arxiv_id": "2108.10341v1",
+    "source_url": "https://arxiv.org/pdf/2108.10341v1",
+    "abs_url": "https://arxiv.org/abs/2108.10341v1",
+    "authors": [
+      "Nicola Tonellotto",
+      "Craig Macdonald"
+    ],
+    "published": "2021-08-23T18:04:25Z",
+    "course": "CS6890-Information-Retrieval",
+    "semester": "Fall2024",
+    "bytes": 1045723
+  },
+  {
+    "doc_id": "Pseudo_Relevance_Feedback_for_Multiple_Representation_Dense_Retrieval",
+    "filename": "Pseudo_Relevance_Feedback_for_Multiple_Representation_Dense_Retrieval.pdf",
+    "title": "Pseudo-Relevance Feedback for Multiple Representation Dense Retrieval",
+    "arxiv_id": "2106.11251v2",
+    "source_url": "https://arxiv.org/pdf/2106.11251v2",
+    "abs_url": "https://arxiv.org/abs/2106.11251v2",
+    "authors": [
+      "Xiao Wang",
+      "Craig Macdonald",
+      "Nicola Tonellotto",
+      "Iadh Ounis"
+    ],
+    "published": "2021-06-21T16:49:03Z",
+    "course": "CS6890-Information-Retrieval",
+    "semester": "Fall2024",
+    "bytes": 739074
+  },
+  {
+    "doc_id": "Learning_to_Rank_in_Generative_Retrieval",
+    "filename": "Learning_to_Rank_in_Generative_Retrieval.pdf",
+    "title": "Learning to Rank in Generative Retrieval",
+    "arxiv_id": "2306.15222v2",
+    "source_url": "https://arxiv.org/pdf/2306.15222v2",
+    "abs_url": "https://arxiv.org/abs/2306.15222v2",
+    "authors": [
+      "Yongqi Li",
+      "Nan Yang",
+      "Liang Wang",
+      "Furu Wei",
+      "Wenjie Li"
+    ],
+    "published": "2023-06-27T05:48:14Z",
+    "course": "CS6890-Information-Retrieval",
+    "semester": "Fall2024",
+    "bytes": 412200
+  },
+  {
+    "doc_id": "Cross_Lingual_Training_with_Dense_Retrieval_for_Document_Retrieval",
+    "filename": "Cross_Lingual_Training_with_Dense_Retrieval_for_Document_Retrieval.pdf",
+    "title": "Cross-Lingual Training with Dense Retrieval for Document Retrieval",
+    "arxiv_id": "2109.01628v1",
+    "source_url": "https://arxiv.org/pdf/2109.01628v1",
+    "abs_url": "https://arxiv.org/abs/2109.01628v1",
+    "authors": [
+      "Peng Shi",
+      "Rui Zhang",
+      "He Bai",
+      "Jimmy Lin"
+    ],
+    "published": "2021-09-03T17:15:38Z",
+    "course": "CS6890-Information-Retrieval",
+    "semester": "Fall2024",
+    "bytes": 196487
+  },
+  {
+    "doc_id": "Imagine_All_The_Relevance_Scenario_Profiled_Indexing_with_Knowledge_Ex",
+    "filename": "Imagine_All_The_Relevance_Scenario_Profiled_Indexing_with_Knowledge_Ex.pdf",
+    "title": "Imagine All The Relevance: Scenario-Profiled Indexing with Knowledge Expansion for Dense Retrieval",
+    "arxiv_id": "2503.23033v2",
+    "source_url": "https://arxiv.org/pdf/2503.23033v2",
+    "abs_url": "https://arxiv.org/abs/2503.23033v2",
+    "authors": [
+      "Sangam Lee",
+      "Ryang Heo",
+      "SeongKu Kang",
+      "Dongha Lee"
+    ],
+    "published": "2025-03-29T10:36:54Z",
+    "course": "CS6890-Information-Retrieval",
+    "semester": "Fall2024",
+    "bytes": 3238560
+  },
+  {
+    "doc_id": "Hybrid_Retrieval_and_Multi_stage_Text_Ranking_Solution_at_TREC_2022_De",
+    "filename": "Hybrid_Retrieval_and_Multi_stage_Text_Ranking_Solution_at_TREC_2022_De.pdf",
+    "title": "Hybrid Retrieval and Multi-stage Text Ranking Solution at TREC 2022 Deep Learning Track",
+    "arxiv_id": "2308.12039v1",
+    "source_url": "https://arxiv.org/pdf/2308.12039v1",
+    "abs_url": "https://arxiv.org/abs/2308.12039v1",
+    "authors": [
+      "Guangwei Xu",
+      "Yangzhao Zhang",
+      "Longhui Zhang",
+      "Dingkun Long",
+      "Pengjun Xie",
+      "Ruijie Guo"
+    ],
+    "published": "2023-08-23T09:56:59Z",
+    "course": "CS6890-Information-Retrieval",
+    "semester": "Fall2024",
+    "bytes": 145356
+  },
+  {
+    "doc_id": "LegalMALR_Multi_Agent_Query_Understanding_and_LLM_Based_Reranking_for_",
+    "filename": "LegalMALR_Multi_Agent_Query_Understanding_and_LLM_Based_Reranking_for_.pdf",
+    "title": "LegalMALR:Multi-Agent Query Understanding and LLM-Based Reranking for Chinese Statute Retrieval",
+    "arxiv_id": "2601.17692v1",
+    "source_url": "https://arxiv.org/pdf/2601.17692v1",
+    "abs_url": "https://arxiv.org/abs/2601.17692v1",
+    "authors": [
+      "Yunhan Li",
+      "Mingjie Xie",
+      "Gaoli Kang",
+      "Zihan Gong",
+      "Gengshen Wu",
+      "Min Yang"
+    ],
+    "published": "2026-01-25T04:44:56Z",
+    "course": "CS6890-Information-Retrieval",
+    "semester": "Fall2024",
+    "bytes": 458169
+  },
+  {
+    "doc_id": "Improve_Dense_Passage_Retrieval_with_Entailment_Tuning",
+    "filename": "Improve_Dense_Passage_Retrieval_with_Entailment_Tuning.pdf",
+    "title": "Improve Dense Passage Retrieval with Entailment Tuning",
+    "arxiv_id": "2410.15801v1",
+    "source_url": "https://arxiv.org/pdf/2410.15801v1",
+    "abs_url": "https://arxiv.org/abs/2410.15801v1",
+    "authors": [
+      "Lu Dai",
+      "Hao Liu",
+      "Hui Xiong"
+    ],
+    "published": "2024-10-21T09:18:30Z",
+    "course": "CS6890-Information-Retrieval",
+    "semester": "Fall2024",
+    "bytes": 564027
+  },
+  {
+    "doc_id": "IMRNNs_An_Efficient_Method_for_Interpretable_Dense_Retrieval_via_Embed",
+    "filename": "IMRNNs_An_Efficient_Method_for_Interpretable_Dense_Retrieval_via_Embed.pdf",
+    "title": "IMRNNs: An Efficient Method for Interpretable Dense Retrieval via Embedding Modulation",
+    "arxiv_id": "2601.20084v1",
+    "source_url": "https://arxiv.org/pdf/2601.20084v1",
+    "abs_url": "https://arxiv.org/abs/2601.20084v1",
+    "authors": [
+      "Yash Saxena",
+      "Ankur Padia",
+      "Kalpa Gunaratna",
+      "Manas Gaur"
+    ],
+    "published": "2026-01-27T22:02:51Z",
+    "course": "CS6890-Information-Retrieval",
+    "semester": "Fall2024",
+    "bytes": 877297
+  },
+  {
+    "doc_id": "Query_Aware_Graph_Neural_Networks_for_Enhanced_Retrieval_Augmented_Gen",
+    "filename": "Query_Aware_Graph_Neural_Networks_for_Enhanced_Retrieval_Augmented_Gen.pdf",
+    "title": "Query-Aware Graph Neural Networks for Enhanced Retrieval-Augmented Generation",
+    "arxiv_id": "2508.05647v1",
+    "source_url": "https://arxiv.org/pdf/2508.05647v1",
+    "abs_url": "https://arxiv.org/abs/2508.05647v1",
+    "authors": [
+      "Vibhor Agrawal",
+      "Fay Wang",
+      "Rishi Puri"
+    ],
+    "published": "2025-07-25T19:42:27Z",
+    "course": "CS6890-Information-Retrieval",
+    "semester": "Fall2024",
+    "bytes": 1274712
+  },
+  {
+    "doc_id": "Dense_X_Retrieval_What_Retrieval_Granularity_Should_We_Use",
+    "filename": "Dense_X_Retrieval_What_Retrieval_Granularity_Should_We_Use.pdf",
+    "title": "Dense X Retrieval: What Retrieval Granularity Should We Use?",
+    "arxiv_id": "2312.06648v3",
+    "source_url": "https://arxiv.org/pdf/2312.06648v3",
+    "abs_url": "https://arxiv.org/abs/2312.06648v3",
+    "authors": [
+      "Tong Chen",
+      "Hongwei Wang",
+      "Sihao Chen",
+      "Wenhao Yu",
+      "Kaixin Ma",
+      "Xinran Zhao",
+      "Hongming Zhang",
+      "Dong Yu"
+    ],
+    "published": "2023-12-11T18:57:35Z",
+    "course": "CS6890-Information-Retrieval",
+    "semester": "Fall2024",
+    "bytes": 935698
+  },
+  {
+    "doc_id": "Learning_Representations_for_Axis_Aligned_Decision_Forests_through_Inp",
+    "filename": "Learning_Representations_for_Axis_Aligned_Decision_Forests_through_Inp.pdf",
+    "title": "Learning Representations for Axis-Aligned Decision Forests through Input Perturbation",
+    "arxiv_id": "2007.14761v2",
+    "source_url": "https://arxiv.org/pdf/2007.14761v2",
+    "abs_url": "https://arxiv.org/abs/2007.14761v2",
+    "authors": [
+      "Sebastian Bruch",
+      "Jan Pfeifer",
+      "Mathieu Guillame-bert"
+    ],
+    "published": "2020-07-29T11:56:38Z",
+    "course": "CS7015-Deep-Learning",
+    "semester": "Spring2025",
+    "bytes": 1521002
+  },
+  {
+    "doc_id": "Supervision_and_Source_Domain_Impact_on_Representation_Learning_A_Hist",
+    "filename": "Supervision_and_Source_Domain_Impact_on_Representation_Learning_A_Hist.pdf",
+    "title": "Supervision and Source Domain Impact on Representation Learning: A Histopathology Case Study",
+    "arxiv_id": "2005.08629v1",
+    "source_url": "https://arxiv.org/pdf/2005.08629v1",
+    "abs_url": "https://arxiv.org/abs/2005.08629v1",
+    "authors": [
+      "Milad Sikaroudi",
+      "Amir Safarpoor",
+      "Benyamin Ghojogh",
+      "Sobhan Shafiei",
+      "Mark Crowley",
+      "H. R. Tizhoosh"
+    ],
+    "published": "2020-05-10T21:27:38Z",
+    "course": "CS7015-Deep-Learning",
+    "semester": "Spring2025",
+    "bytes": 2518071
+  },
+  {
+    "doc_id": "Compositional_Scene_Representation_Learning_via_Reconstruction_A_Surve",
+    "filename": "Compositional_Scene_Representation_Learning_via_Reconstruction_A_Surve.pdf",
+    "title": "Compositional Scene Representation Learning via Reconstruction: A Survey",
+    "arxiv_id": "2202.07135v4",
+    "source_url": "https://arxiv.org/pdf/2202.07135v4",
+    "abs_url": "https://arxiv.org/abs/2202.07135v4",
+    "authors": [
+      "Jinyang Yuan",
+      "Tonglin Chen",
+      "Bin Li",
+      "Xiangyang Xue"
+    ],
+    "published": "2022-02-15T02:14:05Z",
+    "course": "CS7015-Deep-Learning",
+    "semester": "Spring2025",
+    "bytes": 8422515
+  },
+  {
+    "doc_id": "Horizontal_and_Vertical_Ensemble_with_Deep_Representation_for_Classifi",
+    "filename": "Horizontal_and_Vertical_Ensemble_with_Deep_Representation_for_Classifi.pdf",
+    "title": "Horizontal and Vertical Ensemble with Deep Representation for Classification",
+    "arxiv_id": "1306.2759v1",
+    "source_url": "https://arxiv.org/pdf/1306.2759v1",
+    "abs_url": "https://arxiv.org/abs/1306.2759v1",
+    "authors": [
+      "Jingjing Xie",
+      "Bing Xu",
+      "Zhang Chuang"
+    ],
+    "published": "2013-06-12T08:57:35Z",
+    "course": "CS7015-Deep-Learning",
+    "semester": "Spring2025",
+    "bytes": 346659
+  },
+  {
+    "doc_id": "Learning_Representations_Robust_to_Group_Shifts_and_Adversarial_Exampl",
+    "filename": "Learning_Representations_Robust_to_Group_Shifts_and_Adversarial_Exampl.pdf",
+    "title": "Learning Representations Robust to Group Shifts and Adversarial Examples",
+    "arxiv_id": "2202.09446v1",
+    "source_url": "https://arxiv.org/pdf/2202.09446v1",
+    "abs_url": "https://arxiv.org/abs/2202.09446v1",
+    "authors": [
+      "Ming-Chang Chiu",
+      "Xuezhe Ma"
+    ],
+    "published": "2022-02-18T22:06:25Z",
+    "course": "CS7015-Deep-Learning",
+    "semester": "Spring2025",
+    "bytes": 8345259
+  },
+  {
+    "doc_id": "Graph_Signal_Recovery_Using_Restricted_Boltzmann_Machines",
+    "filename": "Graph_Signal_Recovery_Using_Restricted_Boltzmann_Machines.pdf",
+    "title": "Graph Signal Recovery Using Restricted Boltzmann Machines",
+    "arxiv_id": "2011.10549v1",
+    "source_url": "https://arxiv.org/pdf/2011.10549v1",
+    "abs_url": "https://arxiv.org/abs/2011.10549v1",
+    "authors": [
+      "Ankith Mohan",
+      "Aiichiro Nakano",
+      "Emilio Ferrara"
+    ],
+    "published": "2020-11-20T18:43:53Z",
+    "course": "CS7015-Deep-Learning",
+    "semester": "Spring2025",
+    "bytes": 1902711
+  },
+  {
+    "doc_id": "Every_Local_Minimum_Value_is_the_Global_Minimum_Value_of_Induced_Model",
+    "filename": "Every_Local_Minimum_Value_is_the_Global_Minimum_Value_of_Induced_Model.pdf",
+    "title": "Every Local Minimum Value is the Global Minimum Value of Induced Model in Non-convex Machine Learning",
+    "arxiv_id": "1904.03673v3",
+    "source_url": "https://arxiv.org/pdf/1904.03673v3",
+    "abs_url": "https://arxiv.org/abs/1904.03673v3",
+    "authors": [
+      "Kenji Kawaguchi",
+      "Jiaoyang Huang",
+      "Leslie Pack Kaelbling"
+    ],
+    "published": "2019-04-07T15:43:59Z",
+    "course": "CS7015-Deep-Learning",
+    "semester": "Spring2025",
+    "bytes": 577608
+  },
+  {
+    "doc_id": "Graph_Contrastive_Pre_training_for_Effective_Theorem_Reasoning",
+    "filename": "Graph_Contrastive_Pre_training_for_Effective_Theorem_Reasoning.pdf",
+    "title": "Graph Contrastive Pre-training for Effective Theorem Reasoning",
+    "arxiv_id": "2108.10821v1",
+    "source_url": "https://arxiv.org/pdf/2108.10821v1",
+    "abs_url": "https://arxiv.org/abs/2108.10821v1",
+    "authors": [
+      "Zhaoyu Li",
+      "Binghong Chen",
+      "Xujie Si"
+    ],
+    "published": "2021-08-24T16:14:54Z",
+    "course": "CS7015-Deep-Learning",
+    "semester": "Spring2025",
+    "bytes": 523270
+  },
+  {
+    "doc_id": "Enforcing_Linearity_in_DNN_succours_Robustness_and_Adversarial_Image_G",
+    "filename": "Enforcing_Linearity_in_DNN_succours_Robustness_and_Adversarial_Image_G.pdf",
+    "title": "Enforcing Linearity in DNN succours Robustness and Adversarial Image Generation",
+    "arxiv_id": "1910.08108v2",
+    "source_url": "https://arxiv.org/pdf/1910.08108v2",
+    "abs_url": "https://arxiv.org/abs/1910.08108v2",
+    "authors": [
+      "Anindya Sarkar",
+      "Nikhil Kumar Gupta",
+      "Raghu Iyengar"
+    ],
+    "published": "2019-10-17T18:38:40Z",
+    "course": "CS7015-Deep-Learning",
+    "semester": "Spring2025",
+    "bytes": 952546
+  },
+  {
+    "doc_id": "Interpretation_of_Deep_Temporal_Representations_by_Selective_Visualiza",
+    "filename": "Interpretation_of_Deep_Temporal_Representations_by_Selective_Visualiza.pdf",
+    "title": "Interpretation of Deep Temporal Representations by Selective Visualization of Internally Activated Nodes",
+    "arxiv_id": "2004.12538v2",
+    "source_url": "https://arxiv.org/pdf/2004.12538v2",
+    "abs_url": "https://arxiv.org/abs/2004.12538v2",
+    "authors": [
+      "Sohee Cho",
+      "Ginkyeng Lee",
+      "Wonjoon Chang",
+      "Jaesik Choi"
+    ],
+    "published": "2020-04-27T01:45:55Z",
+    "course": "CS7015-Deep-Learning",
+    "semester": "Spring2025",
+    "bytes": 9424554
+  },
+  {
+    "doc_id": "Putting_An_End_to_End_to_End_Gradient_Isolated_Learning_of_Representat",
+    "filename": "Putting_An_End_to_End_to_End_Gradient_Isolated_Learning_of_Representat.pdf",
+    "title": "Putting An End to End-to-End: Gradient-Isolated Learning of Representations",
+    "arxiv_id": "1905.11786v3",
+    "source_url": "https://arxiv.org/pdf/1905.11786v3",
+    "abs_url": "https://arxiv.org/abs/1905.11786v3",
+    "authors": [
+      "Sindy L\u00f6we",
+      "Peter O'Connor",
+      "Bastiaan S. Veeling"
+    ],
+    "published": "2019-05-28T13:00:46Z",
+    "course": "CS7015-Deep-Learning",
+    "semester": "Spring2025",
+    "bytes": 1041914
+  },
+  {
+    "doc_id": "Learning_Personalized_Representation_for_Inverse_Problems_in_Medical_I",
+    "filename": "Learning_Personalized_Representation_for_Inverse_Problems_in_Medical_I.pdf",
+    "title": "Learning Personalized Representation for Inverse Problems in Medical Imaging Using Deep Neural Network",
+    "arxiv_id": "1807.01759v1",
+    "source_url": "https://arxiv.org/pdf/1807.01759v1",
+    "abs_url": "https://arxiv.org/abs/1807.01759v1",
+    "authors": [
+      "Kuang Gong",
+      "Kyungsang Kim",
+      "Jianan Cui",
+      "Ning Guo",
+      "Ciprian Catana",
+      "Jinyi Qi",
+      "Quanzheng Li"
+    ],
+    "published": "2018-07-04T20:00:00Z",
+    "course": "CS7015-Deep-Learning",
+    "semester": "Spring2025",
+    "bytes": 1052617
+  },
+  {
+    "doc_id": "Multi_Layered_Gradient_Boosting_Decision_Trees",
+    "filename": "Multi_Layered_Gradient_Boosting_Decision_Trees.pdf",
+    "title": "Multi-Layered Gradient Boosting Decision Trees",
+    "arxiv_id": "1806.00007v1",
+    "source_url": "https://arxiv.org/pdf/1806.00007v1",
+    "abs_url": "https://arxiv.org/abs/1806.00007v1",
+    "authors": [
+      "Ji Feng",
+      "Yang Yu",
+      "Zhi-Hua Zhou"
+    ],
+    "published": "2018-05-31T14:06:18Z",
+    "course": "CS7015-Deep-Learning",
+    "semester": "Spring2025",
+    "bytes": 2785079
+  },
+  {
+    "doc_id": "Reframing_Neural_Networks_Deep_Structure_in_Overcomplete_Representatio",
+    "filename": "Reframing_Neural_Networks_Deep_Structure_in_Overcomplete_Representatio.pdf",
+    "title": "Reframing Neural Networks: Deep Structure in Overcomplete Representations",
+    "arxiv_id": "2103.05804v2",
+    "source_url": "https://arxiv.org/pdf/2103.05804v2",
+    "abs_url": "https://arxiv.org/abs/2103.05804v2",
+    "authors": [
+      "Calvin Murdock",
+      "George Cazenavette",
+      "Simon Lucey"
+    ],
+    "published": "2021-03-10T01:15:14Z",
+    "course": "CS7015-Deep-Learning",
+    "semester": "Spring2025",
+    "bytes": 2447337
+  },
+  {
+    "doc_id": "AQUATIC_Diff_Additive_Quantization_for_Truly_Tiny_Compressed_Diffusion",
+    "filename": "AQUATIC_Diff_Additive_Quantization_for_Truly_Tiny_Compressed_Diffusion.pdf",
+    "title": "AQUATIC-Diff: Additive Quantization for Truly Tiny Compressed Diffusion Models",
+    "arxiv_id": "2506.05960v2",
+    "source_url": "https://arxiv.org/pdf/2506.05960v2",
+    "abs_url": "https://arxiv.org/abs/2506.05960v2",
+    "authors": [
+      "Adil Hasan",
+      "Thomas Peyrin"
+    ],
+    "published": "2025-06-06T10:37:09Z",
+    "course": "CS7180-Efficient-ML-Systems",
+    "semester": "Spring2025",
+    "bytes": 13546797
+  },
+  {
+    "doc_id": "RepQ_ViT_Scale_Reparameterization_for_Post_Training_Quantization_of_Vi",
+    "filename": "RepQ_ViT_Scale_Reparameterization_for_Post_Training_Quantization_of_Vi.pdf",
+    "title": "RepQ-ViT: Scale Reparameterization for Post-Training Quantization of Vision Transformers",
+    "arxiv_id": "2212.08254v2",
+    "source_url": "https://arxiv.org/pdf/2212.08254v2",
+    "abs_url": "https://arxiv.org/abs/2212.08254v2",
+    "authors": [
+      "Zhikai Li",
+      "Junrui Xiao",
+      "Lianwei Yang",
+      "Qingyi Gu"
+    ],
+    "published": "2022-12-16T02:52:37Z",
+    "course": "CS7180-Efficient-ML-Systems",
+    "semester": "Spring2025",
+    "bytes": 709927
+  },
+  {
+    "doc_id": "Weight_Normalization_based_Quantization_for_Deep_Neural_Network_Compre",
+    "filename": "Weight_Normalization_based_Quantization_for_Deep_Neural_Network_Compre.pdf",
+    "title": "Weight Normalization based Quantization for Deep Neural Network Compression",
+    "arxiv_id": "1907.00593v1",
+    "source_url": "https://arxiv.org/pdf/1907.00593v1",
+    "abs_url": "https://arxiv.org/abs/1907.00593v1",
+    "authors": [
+      "Wen-Pu Cai",
+      "Wu-Jun Li"
+    ],
+    "published": "2019-07-01T07:59:39Z",
+    "course": "CS7180-Efficient-ML-Systems",
+    "semester": "Spring2025",
+    "bytes": 2114797
+  },
+  {
+    "doc_id": "Retraining_Based_Iterative_Weight_Quantization_for_Deep_Neural_Network",
+    "filename": "Retraining_Based_Iterative_Weight_Quantization_for_Deep_Neural_Network.pdf",
+    "title": "Retraining-Based Iterative Weight Quantization for Deep Neural Networks",
+    "arxiv_id": "1805.11233v1",
+    "source_url": "https://arxiv.org/pdf/1805.11233v1",
+    "abs_url": "https://arxiv.org/abs/1805.11233v1",
+    "authors": [
+      "Dongsoo Lee",
+      "Byeongwook Kim"
+    ],
+    "published": "2018-05-29T03:36:40Z",
+    "course": "CS7180-Efficient-ML-Systems",
+    "semester": "Spring2025",
+    "bytes": 294073
+  },
+  {
+    "doc_id": "Model_Compression_and_Efficient_Inference_for_Large_Language_Models_A_",
+    "filename": "Model_Compression_and_Efficient_Inference_for_Large_Language_Models_A_.pdf",
+    "title": "Model Compression and Efficient Inference for Large Language Models: A Survey",
+    "arxiv_id": "2402.09748v1",
+    "source_url": "https://arxiv.org/pdf/2402.09748v1",
+    "abs_url": "https://arxiv.org/abs/2402.09748v1",
+    "authors": [
+      "Wenxiao Wang",
+      "Wei Chen",
+      "Yicong Luo",
+      "Yongliu Long",
+      "Zhengkai Lin",
+      "Liye Zhang",
+      "Binbin Lin",
+      "Deng Cai"
+    ],
+    "published": "2024-02-15T06:58:30Z",
+    "course": "CS7180-Efficient-ML-Systems",
+    "semester": "Spring2025",
+    "bytes": 2041413
+  },
+  {
+    "doc_id": "DeepTwist_Learning_Model_Compression_via_Occasional_Weight_Distortion",
+    "filename": "DeepTwist_Learning_Model_Compression_via_Occasional_Weight_Distortion.pdf",
+    "title": "DeepTwist: Learning Model Compression via Occasional Weight Distortion",
+    "arxiv_id": "1810.12823v1",
+    "source_url": "https://arxiv.org/pdf/1810.12823v1",
+    "abs_url": "https://arxiv.org/abs/1810.12823v1",
+    "authors": [
+      "Dongsoo Lee",
+      "Parichay Kapoor",
+      "Byeongwook Kim"
+    ],
+    "published": "2018-10-30T15:48:30Z",
+    "course": "CS7180-Efficient-ML-Systems",
+    "semester": "Spring2025",
+    "bytes": 271660
+  },
+  {
+    "doc_id": "Semantic_Retention_and_Extreme_Compression_in_LLMs_Can_We_Have_Both",
+    "filename": "Semantic_Retention_and_Extreme_Compression_in_LLMs_Can_We_Have_Both.pdf",
+    "title": "Semantic Retention and Extreme Compression in LLMs: Can We Have Both?",
+    "arxiv_id": "2505.07289v1",
+    "source_url": "https://arxiv.org/pdf/2505.07289v1",
+    "abs_url": "https://arxiv.org/abs/2505.07289v1",
+    "authors": [
+      "Stanislas Laborde",
+      "Martin Cousseau",
+      "Antoun Yaacoub",
+      "Lionel Prevost"
+    ],
+    "published": "2025-05-12T07:23:19Z",
+    "course": "CS7180-Efficient-ML-Systems",
+    "semester": "Spring2025",
+    "bytes": 2881267
+  },
+  {
+    "doc_id": "On_the_Expressive_Power_of_Weight_Quantization_in_Large_Language_Model",
+    "filename": "On_the_Expressive_Power_of_Weight_Quantization_in_Large_Language_Model.pdf",
+    "title": "On the Expressive Power of Weight Quantization in Large Language Models",
+    "arxiv_id": "2606.22249v1",
+    "source_url": "https://arxiv.org/pdf/2606.22249v1",
+    "abs_url": "https://arxiv.org/abs/2606.22249v1",
+    "authors": [
+      "Shao-Qun Zhang"
+    ],
+    "published": "2026-06-20T22:22:26Z",
+    "course": "CS7180-Efficient-ML-Systems",
+    "semester": "Spring2025",
+    "bytes": 1015093
+  },
+  {
+    "doc_id": "R2_Loss_Range_Restriction_Loss_for_Model_Compression_and_Quantization",
+    "filename": "R2_Loss_Range_Restriction_Loss_for_Model_Compression_and_Quantization.pdf",
+    "title": "R2 Loss: Range Restriction Loss for Model Compression and Quantization",
+    "arxiv_id": "2303.08253v2",
+    "source_url": "https://arxiv.org/pdf/2303.08253v2",
+    "abs_url": "https://arxiv.org/abs/2303.08253v2",
+    "authors": [
+      "Arnav Kundu",
+      "Chungkuk Yoo",
+      "Srijan Mishra",
+      "Minsik Cho",
+      "Saurabh Adya"
+    ],
+    "published": "2023-03-14T21:59:21Z",
+    "course": "CS7180-Efficient-ML-Systems",
+    "semester": "Spring2025",
+    "bytes": 1267476
+  },
+  {
+    "doc_id": "Rate_Distortion_For_Model_Compression_From_Theory_To_Practice",
+    "filename": "Rate_Distortion_For_Model_Compression_From_Theory_To_Practice.pdf",
+    "title": "Rate Distortion For Model Compression: From Theory To Practice",
+    "arxiv_id": "1810.06401v2",
+    "source_url": "https://arxiv.org/pdf/1810.06401v2",
+    "abs_url": "https://arxiv.org/abs/1810.06401v2",
+    "authors": [
+      "Weihao Gao",
+      "Yu-Han Liu",
+      "Chong Wang",
+      "Sewoong Oh"
+    ],
+    "published": "2018-10-09T18:44:22Z",
+    "course": "CS7180-Efficient-ML-Systems",
+    "semester": "Spring2025",
+    "bytes": 975149
+  },
+  {
+    "doc_id": "AlphaTuning_Quantization_Aware_Parameter_Efficient_Adaptation_of_Large",
+    "filename": "AlphaTuning_Quantization_Aware_Parameter_Efficient_Adaptation_of_Large.pdf",
+    "title": "AlphaTuning: Quantization-Aware Parameter-Efficient Adaptation of Large-Scale Pre-Trained Language Models",
+    "arxiv_id": "2210.03858v1",
+    "source_url": "https://arxiv.org/pdf/2210.03858v1",
+    "abs_url": "https://arxiv.org/abs/2210.03858v1",
+    "authors": [
+      "Se Jung Kwon",
+      "Jeonghoon Kim",
+      "Jeongin Bae",
+      "Kang Min Yoo",
+      "Jin-Hwa Kim",
+      "Baeseong Park",
+      "Byeongwook Kim",
+      "Jung-Woo Ha"
+    ],
+    "published": "2022-10-08T00:36:00Z",
+    "course": "CS7180-Efficient-ML-Systems",
+    "semester": "Spring2025",
+    "bytes": 729014
+  },
+  {
+    "doc_id": "Efficient_Network_Inference_via_Hardware_Aware_Architecture_Search_Mod",
+    "filename": "Efficient_Network_Inference_via_Hardware_Aware_Architecture_Search_Mod.pdf",
+    "title": "Efficient Network Inference via Hardware-Aware Architecture Search, Model Pruning & Quantization",
+    "arxiv_id": "2606.23210v1",
+    "source_url": "https://arxiv.org/pdf/2606.23210v1",
+    "abs_url": "https://arxiv.org/abs/2606.23210v1",
+    "authors": [
+      "Lucas Heublein",
+      "Mark Deutel",
+      "Axel Plinge",
+      "Felix Ott"
+    ],
+    "published": "2026-06-22T11:54:34Z",
+    "course": "CS7180-Efficient-ML-Systems",
+    "semester": "Spring2025",
+    "bytes": 1625083
+  },
+  {
+    "doc_id": "SmartExchange_Trading_Higher_cost_Memory_Storage_Access_for_Lower_cost",
+    "filename": "SmartExchange_Trading_Higher_cost_Memory_Storage_Access_for_Lower_cost.pdf",
+    "title": "SmartExchange: Trading Higher-cost Memory Storage/Access for Lower-cost Computation",
+    "arxiv_id": "2005.03403v2",
+    "source_url": "https://arxiv.org/pdf/2005.03403v2",
+    "abs_url": "https://arxiv.org/abs/2005.03403v2",
+    "authors": [
+      "Yang Zhao",
+      "Xiaohan Chen",
+      "Yue Wang",
+      "Chaojian Li",
+      "Haoran You",
+      "Yonggan Fu",
+      "Yuan Xie",
+      "Zhangyang Wang"
+    ],
+    "published": "2020-05-07T12:12:49Z",
+    "course": "CS7180-Efficient-ML-Systems",
+    "semester": "Spring2025",
+    "bytes": 2054822
+  },
+  {
+    "doc_id": "Uncovering_the_Hidden_Cost_of_Model_Compression",
+    "filename": "Uncovering_the_Hidden_Cost_of_Model_Compression.pdf",
+    "title": "Uncovering the Hidden Cost of Model Compression",
+    "arxiv_id": "2308.14969v3",
+    "source_url": "https://arxiv.org/pdf/2308.14969v3",
+    "abs_url": "https://arxiv.org/abs/2308.14969v3",
+    "authors": [
+      "Diganta Misra",
+      "Muawiz Chaudhary",
+      "Agam Goyal",
+      "Bharat Runwal",
+      "Pin Yu Chen"
+    ],
+    "published": "2023-08-29T01:47:49Z",
+    "course": "CS7180-Efficient-ML-Systems",
+    "semester": "Spring2025",
+    "bytes": 18078271
+  },
+  {
+    "doc_id": "A_Survey_Analyzing_Generalization_in_Deep_Reinforcement_Learning",
+    "filename": "A_Survey_Analyzing_Generalization_in_Deep_Reinforcement_Learning.pdf",
+    "title": "A Survey Analyzing Generalization in Deep Reinforcement Learning",
+    "arxiv_id": "2401.02349v2",
+    "source_url": "https://arxiv.org/pdf/2401.02349v2",
+    "abs_url": "https://arxiv.org/abs/2401.02349v2",
+    "authors": [
+      "Ezgi Korkmaz"
+    ],
+    "published": "2024-01-04T16:45:01Z",
+    "course": "CS6320-Reinforcement-Learning",
+    "semester": "Fall2025",
+    "bytes": 4436398
+  },
+  {
+    "doc_id": "Influencing_Reinforcement_Learning_through_Natural_Language_Guidance",
+    "filename": "Influencing_Reinforcement_Learning_through_Natural_Language_Guidance.pdf",
+    "title": "Influencing Reinforcement Learning through Natural Language Guidance",
+    "arxiv_id": "2104.01506v2",
+    "source_url": "https://arxiv.org/pdf/2104.01506v2",
+    "abs_url": "https://arxiv.org/abs/2104.01506v2",
+    "authors": [
+      "Tasmia Tasrin",
+      "Md Sultan Al Nahian",
+      "Habarakadage Perera",
+      "Brent Harrison"
+    ],
+    "published": "2021-04-04T00:23:39Z",
+    "course": "CS6320-Reinforcement-Learning",
+    "semester": "Fall2025",
+    "bytes": 489304
+  },
+  {
+    "doc_id": "Implicit_Policy_for_Reinforcement_Learning",
+    "filename": "Implicit_Policy_for_Reinforcement_Learning.pdf",
+    "title": "Implicit Policy for Reinforcement Learning",
+    "arxiv_id": "1806.06798v2",
+    "source_url": "https://arxiv.org/pdf/1806.06798v2",
+    "abs_url": "https://arxiv.org/abs/1806.06798v2",
+    "authors": [
+      "Yunhao Tang",
+      "Shipra Agrawal"
+    ],
+    "published": "2018-06-10T08:24:36Z",
+    "course": "CS6320-Reinforcement-Learning",
+    "semester": "Fall2025",
+    "bytes": 3271477
+  },
+  {
+    "doc_id": "Integrating_Behavior_Cloning_and_Reinforcement_Learning_for_Improved_P",
+    "filename": "Integrating_Behavior_Cloning_and_Reinforcement_Learning_for_Improved_P.pdf",
+    "title": "Integrating Behavior Cloning and Reinforcement Learning for Improved Performance in Dense and Sparse Reward Environments",
+    "arxiv_id": "1910.04281v2",
+    "source_url": "https://arxiv.org/pdf/1910.04281v2",
+    "abs_url": "https://arxiv.org/abs/1910.04281v2",
+    "authors": [
+      "Vinicius G. Goecks",
+      "Gregory M. Gremillion",
+      "Vernon J. Lawhern",
+      "John Valasek",
+      "Nicholas R. Waytowich"
+    ],
+    "published": "2019-10-09T22:32:23Z",
+    "course": "CS6320-Reinforcement-Learning",
+    "semester": "Fall2025",
+    "bytes": 4656102
+  },
+  {
+    "doc_id": "A_Brief_Survey_of_Deep_Reinforcement_Learning",
+    "filename": "A_Brief_Survey_of_Deep_Reinforcement_Learning.pdf",
+    "title": "A Brief Survey of Deep Reinforcement Learning",
+    "arxiv_id": "1708.05866v2",
+    "source_url": "https://arxiv.org/pdf/1708.05866v2",
+    "abs_url": "https://arxiv.org/abs/1708.05866v2",
+    "authors": [
+      "Kai Arulkumaran",
+      "Marc Peter Deisenroth",
+      "Miles Brundage",
+      "Anil Anthony Bharath"
+    ],
+    "published": "2017-08-19T15:55:31Z",
+    "course": "CS6320-Reinforcement-Learning",
+    "semester": "Fall2025",
+    "bytes": 6418022
+  },
+  {
+    "doc_id": "Off_Policy_Deep_Reinforcement_Learning_without_Exploration",
+    "filename": "Off_Policy_Deep_Reinforcement_Learning_without_Exploration.pdf",
+    "title": "Off-Policy Deep Reinforcement Learning without Exploration",
+    "arxiv_id": "1812.02900v3",
+    "source_url": "https://arxiv.org/pdf/1812.02900v3",
+    "abs_url": "https://arxiv.org/abs/1812.02900v3",
+    "authors": [
+      "Scott Fujimoto",
+      "David Meger",
+      "Doina Precup"
+    ],
+    "published": "2018-12-07T04:03:25Z",
+    "course": "CS6320-Reinforcement-Learning",
+    "semester": "Fall2025",
+    "bytes": 2239587
+  },
+  {
+    "doc_id": "Towards_Task_Prioritized_Policy_Composition",
+    "filename": "Towards_Task_Prioritized_Policy_Composition.pdf",
+    "title": "Towards Task-Prioritized Policy Composition",
+    "arxiv_id": "2209.09536v1",
+    "source_url": "https://arxiv.org/pdf/2209.09536v1",
+    "abs_url": "https://arxiv.org/abs/2209.09536v1",
+    "authors": [
+      "Finn Rietz",
+      "Erik Schaffernicht",
+      "Todor Stoyanov",
+      "Johannes A. Stork"
+    ],
+    "published": "2022-09-20T08:08:04Z",
+    "course": "CS6320-Reinforcement-Learning",
+    "semester": "Fall2025",
+    "bytes": 438371
+  },
+  {
+    "doc_id": "Deep_Reinforcement_Learning_for_Robotic_Manipulation_with_Asynchronous",
+    "filename": "Deep_Reinforcement_Learning_for_Robotic_Manipulation_with_Asynchronous.pdf",
+    "title": "Deep Reinforcement Learning for Robotic Manipulation with Asynchronous Off-Policy Updates",
+    "arxiv_id": "1610.00633v2",
+    "source_url": "https://arxiv.org/pdf/1610.00633v2",
+    "abs_url": "https://arxiv.org/abs/1610.00633v2",
+    "authors": [
+      "Shixiang Gu",
+      "Ethan Holly",
+      "Timothy Lillicrap",
+      "Sergey Levine"
+    ],
+    "published": "2016-10-03T16:52:10Z",
+    "course": "CS6320-Reinforcement-Learning",
+    "semester": "Fall2025",
+    "bytes": 2390831
+  },
+  {
+    "doc_id": "Provable_Fictitious_Play_for_General_Mean_Field_Games",
+    "filename": "Provable_Fictitious_Play_for_General_Mean_Field_Games.pdf",
+    "title": "Provable Fictitious Play for General Mean-Field Games",
+    "arxiv_id": "2010.04211v1",
+    "source_url": "https://arxiv.org/pdf/2010.04211v1",
+    "abs_url": "https://arxiv.org/abs/2010.04211v1",
+    "authors": [
+      "Qiaomin Xie",
+      "Zhuoran Yang",
+      "Zhaoran Wang",
+      "Andreea Minca"
+    ],
+    "published": "2020-10-08T18:46:48Z",
+    "course": "CS6320-Reinforcement-Learning",
+    "semester": "Fall2025",
+    "bytes": 355969
+  },
+  {
+    "doc_id": "Hindsight_Experience_Replay_Accelerates_Proximal_Policy_Optimization",
+    "filename": "Hindsight_Experience_Replay_Accelerates_Proximal_Policy_Optimization.pdf",
+    "title": "Hindsight Experience Replay Accelerates Proximal Policy Optimization",
+    "arxiv_id": "2410.22524v1",
+    "source_url": "https://arxiv.org/pdf/2410.22524v1",
+    "abs_url": "https://arxiv.org/abs/2410.22524v1",
+    "authors": [
+      "Douglas C. Crowder",
+      "Darrien M. McKenzie",
+      "Matthew L. Trappett",
+      "Frances S. Chance"
+    ],
+    "published": "2024-10-29T20:37:23Z",
+    "course": "CS6320-Reinforcement-Learning",
+    "semester": "Fall2025",
+    "bytes": 2918822
+  },
+  {
+    "doc_id": "Low_Complexity_Policy_Tessellations_in_Structured_Markov_Decision_Proc",
+    "filename": "Low_Complexity_Policy_Tessellations_in_Structured_Markov_Decision_Proc.pdf",
+    "title": "Low-Complexity Policy Tessellations in Structured Markov Decision Processes",
+    "arxiv_id": "2606.25593v1",
+    "source_url": "https://arxiv.org/pdf/2606.25593v1",
+    "abs_url": "https://arxiv.org/abs/2606.25593v1",
+    "authors": [
+      "Fredy Pokou"
+    ],
+    "published": "2026-06-24T09:00:16Z",
+    "course": "CS6320-Reinforcement-Learning",
+    "semester": "Fall2025",
+    "bytes": 854113
+  },
+  {
+    "doc_id": "Adversarial_Imitation_Learning_via_Random_Search",
+    "filename": "Adversarial_Imitation_Learning_via_Random_Search.pdf",
+    "title": "Adversarial Imitation Learning via Random Search",
+    "arxiv_id": "2008.09450v1",
+    "source_url": "https://arxiv.org/pdf/2008.09450v1",
+    "abs_url": "https://arxiv.org/abs/2008.09450v1",
+    "authors": [
+      "MyungJae Shin",
+      "Joongheon Kim"
+    ],
+    "published": "2020-08-21T12:40:03Z",
+    "course": "CS6320-Reinforcement-Learning",
+    "semester": "Fall2025",
+    "bytes": 534848
+  },
+  {
+    "doc_id": "Diverse_Policies_Converge_in_Reward_free_Markov_Decision_Processe",
+    "filename": "Diverse_Policies_Converge_in_Reward_free_Markov_Decision_Processe.pdf",
+    "title": "Diverse Policies Converge in Reward-free Markov Decision Processe",
+    "arxiv_id": "2308.11924v1",
+    "source_url": "https://arxiv.org/pdf/2308.11924v1",
+    "abs_url": "https://arxiv.org/abs/2308.11924v1",
+    "authors": [
+      "Fanqi Lin",
+      "Shiyu Huang",
+      "Weiwei Tu"
+    ],
+    "published": "2023-08-23T05:17:51Z",
+    "course": "CS6320-Reinforcement-Learning",
+    "semester": "Fall2025",
+    "bytes": 1002084
+  },
+  {
+    "doc_id": "Optimizing_Dialogue_Management_with_Reinforcement_Learning_Experiments",
+    "filename": "Optimizing_Dialogue_Management_with_Reinforcement_Learning_Experiments.pdf",
+    "title": "Optimizing Dialogue Management with Reinforcement Learning: Experiments with the NJFun System",
+    "arxiv_id": "1106.0676v1",
+    "source_url": "https://arxiv.org/pdf/1106.0676v1",
+    "abs_url": "https://arxiv.org/abs/1106.0676v1",
+    "authors": [
+      "M. Kearns",
+      "D. Litman",
+      "S. Singh",
+      "M. Walker"
+    ],
+    "published": "2011-06-03T14:55:23Z",
+    "course": "CS6320-Reinforcement-Learning",
+    "semester": "Fall2025",
+    "bytes": 321692
+  }
+]

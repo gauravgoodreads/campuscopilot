@@ -1,0 +1,38 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: campuscopilot-db
+    environment:
+      POSTGRES_USER: campus
+      POSTGRES_PASSWORD: campus
+      POSTGRES_DB: campuscopilot
+    ports:
+      - "55432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U campus -d campuscopilot"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  api:
+    build: .
+    container_name: campuscopilot-api
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      CC_STORE_BACKEND: postgres
+      CC_PG_DSN: postgresql://campus:campus@db:5432/campuscopilot
+      GROQ_API_KEY: ${GROQ_API_KEY}
+      CC_LLM_MODEL: ${CC_LLM_MODEL:-llama-3.3-70b-versatile}
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+    profiles:
+      - api
+
+volumes:
+  pgdata:

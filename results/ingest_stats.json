@@ -1,0 +1,16 @@
+{
+  "documents_ingested": 70,
+  "documents_skipped": 0,
+  "skipped_detail": [],
+  "pages": 1030,
+  "chunks": 4661,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "embedding_dim": 384,
+  "store_backend": "postgres+pgvector",
+  "chunk_tokens": 160,
+  "chunk_overlap": 32,
+  "embed_seconds": 171.69,
+  "total_seconds": 234.31,
+  "documents_in_store": 70,
+  "chunks_in_store": 4661
+}

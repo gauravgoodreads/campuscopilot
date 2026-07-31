@@ -1,0 +1,16 @@
+{
+  "documents_ingested": 6,
+  "documents_skipped": 0,
+  "skipped_detail": [],
+  "pages": 67,
+  "chunks": 325,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "embedding_dim": 384,
+  "store_backend": "sqlite+numpy",
+  "chunk_tokens": 160,
+  "chunk_overlap": 32,
+  "embed_seconds": 11.77,
+  "total_seconds": 23.1,
+  "documents_in_store": 6,
+  "chunks_in_store": 325
+}

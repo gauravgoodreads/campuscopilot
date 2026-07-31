@@ -1,0 +1,18 @@
+# Pinned to the versions the measured evaluation was actually run against.
+# See results/SUMMARY.md for the environment block captured at run time.
+
+fastapi==0.135.3
+uvicorn==0.44.0
+pydantic==2.13.0
+httpx==0.27.2
+
+pypdf==6.14.2
+psycopg[binary]==3.3.4
+
+numpy==2.4.1
+scikit-learn==1.8.0
+sentence-transformers==5.6.1
+torch==2.13.0
+transformers==5.14.1
+
+pytest==9.0.3
