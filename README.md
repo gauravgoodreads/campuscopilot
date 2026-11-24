@@ -129,14 +129,44 @@ curl -s localhost:8000/ask -H 'content-type: application/json' \
 
 ## Measured Results
 
-**Status: retrieval, grounding, abstention and latency metrics have NOT been
-measured yet.** The Groq API key supplied for this build returns
-`401 invalid_api_key` on both `GET /models` and `POST /chat/completions`, so
-the ground-truth question set could not be generated and no evaluation run has
-happened. Rather than publish estimated or placeholder numbers, this section
-lists only what was actually measured and leaves the rest empty.
+Measured on 2026-08-01. Raw output is in
+[`results/evaluation.json`](results/evaluation.json) and the rendered report is
+in [`results/SUMMARY.md`](results/SUMMARY.md).
 
-To produce the full results once a valid key is available:
+### Retrieval
+
+110 in-scope questions, one relevant chunk each, exact chunk-id match, over
+70 documents and 4,661 chunks:
+
+| Metric | Dense only | Hybrid BM25 + dense (RRF) | Delta |
+| --- | --- | --- | --- |
+| Hit@1 | 0.3727 | 0.5273 | +0.1545 |
+| Hit@5 | 0.6636 | 0.8818 | +0.2182 |
+| Hit@10 | 0.7455 | 0.9636 | +0.2182 |
+| MRR | 0.5015 | 0.6829 | +0.1814 |
+| nDCG@10 | 0.5607 | 0.7515 | +0.1909 |
+
+Retrieval latency (p50 / p95 / p99): 18.48 / 24.36 / 43.68 ms dense,
+24.41 / 33.0 / 46.33 ms hybrid.
+
+The comparison changes two things at once: hybrid adds the BM25 arm and also
+draws from a 50-chunk dense pool, where dense-only draws 10. The separate effect
+of each was not isolated.
+
+### Abstention
+
+The confidence threshold (0.32) was fitted on a calibration split and applied
+unchanged to held-out questions: **19 of 21 out-of-scope questions
+(90.5%) were declined**. This is a small sample of easy negatives; see
+the limitations below.
+
+### Question-set filtering
+
+153 candidate in-scope questions were generated and 110 kept, so 43 (28%) were
+rejected by the degeneracy filters. Filter trips total 44 because one candidate
+tripped two filters.
+
+### Reproduce
 
 ```bash
 export GROQ_API_KEY=...            # PowerShell: $env:GROQ_API_KEY="..."
@@ -145,10 +175,7 @@ python scripts/ingest.py --reset
 python scripts/run_eval.py
 ```
 
-That writes `results/evaluation.json` and `results/SUMMARY.md`, and this
-section will be replaced with the contents of that run.
-
-### What has been measured
+### Corpus and tests
 
 Measured on 2026-08-01 on Windows 10 with Python 3.14.2.
 
@@ -175,13 +202,13 @@ through the identical interface.
 Test suite: 106 tests, all passing, in 13.75 s. The 24 store-contract tests run
 twice, once against SQLite and once against the live pgvector container.
 
-### Not yet measured
+### Not measured
 
-Hit@1, Hit@5, Hit@10, MRR and nDCG@10 with and without reranking; citation
-precision; unsupported-claim rate with and without grounding enforcement;
-abstention accuracy; and end-to-end latency percentiles. All of these depend on
-the LLM-generated question set. The code paths for every one of them are
-implemented and unit-tested; only the measurement run is missing.
+Citation precision, unsupported-claim rate with and without grounding, the
+in-scope answer rate and end-to-end latency. The recorded run used a generation
+sample of 0 questions because of hosted LLM token limits, so those fields in
+`evaluation.json` are empty placeholders, not measured zeros. The code paths are
+implemented and unit-tested.
 
 ## Evaluation methodology and limitations
 

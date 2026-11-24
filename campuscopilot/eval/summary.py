@@ -130,29 +130,34 @@ def render_summary(payload: dict[str, Any]) -> str:
         "carrying it shares at least 35 percent of its content tokens with that "
         "page's real text. No LLM judge is used.")
     add("")
-    add("| Metric | Grounding OFF | Grounding ON |")
-    add("| --- | --- | --- |")
-    add(f"| Questions | {gen_off['n_questions']} | {gen_on['n_questions']} |")
-    add(f"| Citations emitted | {gen_off['total_citations']} | {gen_on['total_citations']} |")
-    add(f"| Citation precision | {_num(gen_off['citation_precision'])} | "
-        f"{_num(gen_on['citation_precision'])} |")
-    add(f"| Citation resolution rate | {_num(gen_off['citation_resolution_rate'])} | "
-        f"{_num(gen_on['citation_resolution_rate'])} |")
-    add(f"| Unsupported-claim rate | {_num(gen_off['unsupported_claim_rate'])} | "
-        f"{_num(gen_on['unsupported_claim_rate'])} |")
-    add(f"| Substantive sentences | {gen_off['substantive_sentences']} | "
-        f"{gen_on['substantive_sentences']} |")
-    add(f"| Answers with no citation | {gen_off['answers_with_no_citation']} | "
-        f"{gen_on['answers_with_no_citation']} |")
-    add(f"| Abstain rate | {_num(gen_off['abstain_rate'])} | "
-        f"{_num(gen_on['abstain_rate'])} |")
-    add(f"| Gold-page citation rate | {_num(gen_off['gold_page_citation_rate'])} | "
-        f"{_num(gen_on['gold_page_citation_rate'])} |")
-    add("")
-    add(f"Measured effect of enforcing grounding: unsupported-claim rate goes from "
-        f"{_num(grounding['unsupported_claim_rate_off'])} to "
-        f"{_num(grounding['unsupported_claim_rate_on'])} "
-        f"(absolute change {grounding['absolute_reduction']:+.4f}).")
+    if gen_on["n_questions"] and gen_off["n_questions"]:
+        add("| Metric | Grounding OFF | Grounding ON |")
+        add("| --- | --- | --- |")
+        add(f"| Questions | {gen_off['n_questions']} | {gen_on['n_questions']} |")
+        add(f"| Citations emitted | {gen_off['total_citations']} | {gen_on['total_citations']} |")
+        add(f"| Citation precision | {_num(gen_off['citation_precision'])} | "
+            f"{_num(gen_on['citation_precision'])} |")
+        add(f"| Citation resolution rate | {_num(gen_off['citation_resolution_rate'])} | "
+            f"{_num(gen_on['citation_resolution_rate'])} |")
+        add(f"| Unsupported-claim rate | {_num(gen_off['unsupported_claim_rate'])} | "
+            f"{_num(gen_on['unsupported_claim_rate'])} |")
+        add(f"| Substantive sentences | {gen_off['substantive_sentences']} | "
+            f"{gen_on['substantive_sentences']} |")
+        add(f"| Answers with no citation | {gen_off['answers_with_no_citation']} | "
+            f"{gen_on['answers_with_no_citation']} |")
+        add(f"| Abstain rate | {_num(gen_off['abstain_rate'])} | "
+            f"{_num(gen_on['abstain_rate'])} |")
+        add(f"| Gold-page citation rate | {_num(gen_off['gold_page_citation_rate'])} | "
+            f"{_num(gen_on['gold_page_citation_rate'])} |")
+        add("")
+        add(f"Measured effect of enforcing grounding: unsupported-claim rate goes from "
+            f"{_num(grounding['unsupported_claim_rate_off'])} to "
+            f"{_num(grounding['unsupported_claim_rate_on'])} "
+            f"(absolute change {grounding['absolute_reduction']:+.4f}).")
+    else:
+        add("Not measured in this run: the generation sample was 0 questions, so "
+            "citation precision, unsupported-claim rate and the effect of "
+            "grounding have no data behind them.")
     add("")
 
     add("## Abstention (held-out splits)")
@@ -161,29 +166,37 @@ def render_summary(payload: dict[str, Any]) -> str:
     add(f"- Correctly abstained on out-of-scope: "
         f"{abstention['out_of_scope_correctly_abstained']} "
         f"({_pct(abstention['out_of_scope_abstain_rate'])})")
-    add(f"- In-scope questions answered rather than abstained: "
-        f"{abstention['in_scope_correctly_answered']}/{abstention['n_in_scope']} "
-        f"({_pct(abstention['in_scope_answer_rate'])})")
-    add(f"- False-abstain rate on in-scope: "
-        f"{_pct(abstention['in_scope_false_abstain_rate'])}")
-    add(f"- Overall abstention accuracy: {_num(abstention['abstention_accuracy'])}")
-    add(f"- Balanced abstention accuracy: "
-        f"{_num(abstention['balanced_abstention_accuracy'])}")
+    if abstention["n_in_scope"]:
+        add(f"- In-scope questions answered rather than abstained: "
+            f"{abstention['in_scope_correctly_answered']}/{abstention['n_in_scope']} "
+            f"({_pct(abstention['in_scope_answer_rate'])})")
+        add(f"- False-abstain rate on in-scope: "
+            f"{_pct(abstention['in_scope_false_abstain_rate'])}")
+        add(f"- Overall abstention accuracy: {_num(abstention['abstention_accuracy'])}")
+        add(f"- Balanced abstention accuracy: "
+            f"{_num(abstention['balanced_abstention_accuracy'])}")
+    else:
+        add("- In-scope answer rate, false-abstain rate and combined abstention "
+            "accuracy: not measured (0 in-scope questions in this run)")
     add("")
 
     add("## End-to-end latency (grounding ON, full agent path)")
     add("")
-    add("| Percentile | Milliseconds |")
-    add("| --- | --- |")
-    add(f"| p50 | {latency['p50']} |")
-    add(f"| p95 | {latency['p95']} |")
-    add(f"| p99 | {latency['p99']} |")
-    add(f"| mean | {latency['mean']} |")
-    add(f"| max | {latency['max']} |")
-    add("")
-    add(f"Requests measured: {latency['n']}. This is wall-clock time for the whole "
-        "agent turn, including retrieval, confidence scoring, LLM tool-calling "
-        "round trips and citation verification, against the hosted LLM API.")
+    if latency["n"]:
+        add("| Percentile | Milliseconds |")
+        add("| --- | --- |")
+        add(f"| p50 | {latency['p50']} |")
+        add(f"| p95 | {latency['p95']} |")
+        add(f"| p99 | {latency['p99']} |")
+        add(f"| mean | {latency['mean']} |")
+        add(f"| max | {latency['max']} |")
+        add("")
+        add(f"Requests measured: {latency['n']}. This is wall-clock time for the whole "
+            "agent turn, including retrieval, confidence scoring, LLM tool-calling "
+            "round trips and citation verification, against the hosted LLM API.")
+    else:
+        add("Not measured in this run: 0 requests went through the full agent path "
+            "on in-scope questions.")
     add("")
 
     usage = payload.get("llm_usage") or {}

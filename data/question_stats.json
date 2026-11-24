@@ -1,0 +1,22 @@
+{
+  "in_scope_kept": 110,
+  "in_scope_attempts": 153,
+  "out_of_scope_kept": 32,
+  "rejected_by_filter": {
+    "verbatim_chunk_ngram": 27,
+    "title_leakage": 12,
+    "too_short": 5
+  },
+  "rejection_rate": 0.2876,
+  "generation_errors": 0,
+  "prose_candidate_chunks": 3379,
+  "seed": 20240601,
+  "filters": {
+    "min_question_tokens": 6,
+    "max_question_tokens": 60,
+    "max_shared_ngram_with_chunk": 8,
+    "max_shared_ngram_with_title": 4,
+    "answer_leak_ngram": 6,
+    "max_questions_per_document": 3
+  }
+}

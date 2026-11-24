@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import logging
+import re
 from dataclasses import dataclass, field
 from typing import Any
 
@@ -22,7 +23,8 @@ TOOL_SCHEMAS: list[dict[str, Any]] = [
             "description": (
                 "Search the course PDF corpus for passages relevant to a query. "
                 "Returns ranked chunks with the exact filename and page numbers "
-                "needed to cite them."
+                "needed to cite them. Searches every course unless the caller "
+                "has already scoped the session to one."
             ),
             "parameters": {
                 "type": "object",
@@ -30,18 +32,6 @@ TOOL_SCHEMAS: list[dict[str, Any]] = [
                     "query": {
                         "type": "string",
                         "description": "Natural-language search query.",
-                    },
-                    "course": {
-                        "type": "string",
-                        "description": "Optional course code filter, e.g. CS7015-Deep-Learning.",
-                    },
-                    "semester": {
-                        "type": "string",
-                        "description": "Optional semester filter, e.g. Spring2025.",
-                    },
-                    "top_k": {
-                        "type": "integer",
-                        "description": "How many passages to return (default 6, max 15).",
                     },
                 },
                 "required": ["query"],
@@ -63,7 +53,10 @@ TOOL_SCHEMAS: list[dict[str, Any]] = [
                         "type": "string",
                         "description": "PDF filename exactly as returned by search_docs.",
                     },
-                    "page": {"type": "integer", "description": "1-based page number."},
+                    # Declared as a string because Groq validates tool arguments
+                    # server-side and models frequently emit "12" rather than 12,
+                    # which fails an integer schema before the call reaches us.
+                    "page": {"type": "string", "description": "1-based page number."},
                 },
                 "required": ["filename", "page"],
             },
@@ -74,15 +67,12 @@ TOOL_SCHEMAS: list[dict[str, Any]] = [
         "function": {
             "name": "list_docs",
             "description": (
-                "List documents in the corpus, optionally filtered by course or "
-                "semester. Use to answer questions about what material exists."
+                "List documents available in the corpus. Use to answer questions "
+                "about what material exists."
             ),
             "parameters": {
                 "type": "object",
-                "properties": {
-                    "course": {"type": "string", "description": "Optional course filter."},
-                    "semester": {"type": "string", "description": "Optional semester filter."},
-                },
+                "properties": {},
                 "required": [],
             },
         },
@@ -119,18 +109,30 @@ def _hit_payload(hit: SearchHit) -> dict[str, Any]:
     }
 
 
+def _as_int(value: Any, default: int) -> int:
+    """Coerce a tool argument to int, tolerating '12', '12.0' and 'p.12'."""
+    if isinstance(value, bool) or value is None:
+        return default
+    if isinstance(value, (int, float)):
+        return int(value)
+    digits = re.search(r"\d+", str(value))
+    return int(digits.group()) if digits else default
+
+
 def run_tool(name: str, arguments: dict[str, Any], ctx: ToolContext) -> str:
     """Dispatch a tool call and return its JSON string result."""
     ctx.calls.append({"name": name, "arguments": arguments})
 
     if name == "search_docs":
-        top_k = int(arguments.get("top_k") or 6)
-        top_k = max(1, min(top_k, 15))
+        top_k = max(1, min(_as_int(arguments.get("top_k"), 6), 15))
+        # Scope comes from the session, never from the model. Left to its own
+        # devices an LLM will guess a plausible course filter for an unscoped
+        # question and silently hide the answer in every other course.
         result = ctx.retriever.retrieve(
             query=str(arguments.get("query", "")),
             top_k=top_k,
-            course=arguments.get("course") or ctx.course,
-            semester=arguments.get("semester") or ctx.semester,
+            course=ctx.course,
+            semester=ctx.semester,
         )
         known = {h.chunk_id for h in ctx.evidence}
         ctx.evidence.extend(h for h in result.hits if h.chunk_id not in known)
@@ -138,7 +140,7 @@ def run_tool(name: str, arguments: dict[str, Any], ctx: ToolContext) -> str:
 
     if name == "get_page_snippet":
         filename = str(arguments.get("filename", ""))
-        page = int(arguments.get("page") or 0)
+        page = _as_int(arguments.get("page"), 0)
         doc_id = ctx.filename_to_doc().get(filename)
         if doc_id is None:
             return json.dumps({"error": f"unknown filename: {filename}"}, ensure_ascii=True)
@@ -159,10 +161,7 @@ def run_tool(name: str, arguments: dict[str, Any], ctx: ToolContext) -> str:
         )
 
     if name == "list_docs":
-        docs = ctx.store.list_documents(
-            course=arguments.get("course") or ctx.course,
-            semester=arguments.get("semester") or ctx.semester,
-        )
+        docs = ctx.store.list_documents(course=ctx.course, semester=ctx.semester)
         return json.dumps(
             {
                 "count": len(docs),

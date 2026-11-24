@@ -6,6 +6,30 @@ import os
 from dataclasses import dataclass, field
 from pathlib import Path
 
+_DOTENV_LOADED = False
+
+
+def load_dotenv(path: str | Path = ".env") -> None:
+    """Populate os.environ from a .env file without clobbering real env vars.
+
+    Variables already exported in the shell win, so CI and container settings
+    always override the local file.
+    """
+    global _DOTENV_LOADED
+    env_path = Path(path)
+    if _DOTENV_LOADED or not env_path.is_file():
+        return
+    for raw in env_path.read_text(encoding="utf-8").splitlines():
+        line = raw.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        key, _, value = line.partition("=")
+        key = key.strip()
+        value = value.strip().strip('"').strip("'")
+        if key and key not in os.environ:
+            os.environ[key] = value
+    _DOTENV_LOADED = True
+
 
 def _env_str(name: str, default: str) -> str:
     value = os.environ.get(name)
@@ -112,5 +136,6 @@ def get_config(refresh: bool = False) -> Config:
     """Process-wide config singleton."""
     global _config
     if _config is None or refresh:
+        load_dotenv()
         _config = Config()
     return _config
